@@ -1,0 +1,8 @@
+{
+  "url": "https://github.com/siradel-oss/clang-format-prebuilt/archive/refs/tags/v23.1.7.tar.gz",
+  "strip_prefix": "clang-format-prebuilt-23.1.7",
+  "integrity": "sha256-UuIrBGN1d1pctnq4shNezqxPyVxQHWxZjPA50PCv1gQ=",
+  "patches": {
+    "module_dot_bazel_version.patch": "sha256-fQ8iZN8ls8hB22MnNcYvzIMOYenH/hFvmXfUz/tWmYk="
+  }
+}
